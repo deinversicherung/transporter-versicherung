@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fahrraddiebstahl: So schützt du dein Bike und deinen Geldbeutel</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            line-height: 1.8;
+            color: #2c3e50;
+            background: #f5f7fa;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 0 40px rgba(0,0,0,0.1);
+        }
+
+        header {
+            background: linear-gradient(to right, #1e3c72, #2a5298);
+            color: white;
+            padding: 60px 50px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120"><path d="M0,0 Q300,50 600,30 T1200,40 L1200,120 L0,120 Z" fill="rgba(255,255,255,0.05)"/></svg>') no-repeat bottom;
+            background-size: cover;
+        }
+
+        h1 {
+            font-size: 2.8em;
+            font-weight: 700;
+            line-height: 1.3;
+            position: relative;
+            z-index: 1;
+            margin-bottom: 15px;
+        }
+
+        .header-subtitle {
+            font-size: 1.1em;
+            opacity: 0.95;
+            font-style: italic;
+            position: relative;
+            z-index: 1;
+        }
+
+        .intro-section {
+            background: #ecf0f1;
+            padding: 40px 50px;
+            border-left: 6px solid #3498db;
+        }
+
+        .intro-section p {
+            font-size: 1.1em;
+            margin-bottom: 18px;
+            color: #34495e;
+        }
+
+        .intro-section p:last-child {
+            margin-bottom: 0;
+            font-weight: 600;
+            color: #2c3e50;
+        }
+
+        .content {
+            padding: 50px;
+        }
+
+        h2 {
+            font-size: 2em;
+            color: #1e3c72;
+            margin: 50px 0 25px 0;
+            padding-bottom: 15px;
+            border-bottom: 4px solid #3498db;
+            font-weight: 700;
+        }
+
+        h2:first-of-type {
+            margin-top: 0;
+        }
+
+        .section-number {
+            color: #3498db;
+            font-weight: 700;
+        }
+
+        p {
+            margin-bottom: 20px;
+            font-size: 1.05em;
+            text-align: justify;
+        }
+
+        .info-card {
+            background: #f8f9fa;
+            padding: 30px;
+            margin: 25px 0;
+            border-radius: 8px;
+            border-left: 6px solid #3498db;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+
+        .info-card h3 {
+            color: #1e3c72;
+            font-size: 1.3em;
+            margin-bottom: 12px;
+            font-weight: 600;
+        }
+
+        .info-card p {
+            margin-bottom: 10px;
+        }
+
+        .info-card p:last-child {
+            margin-bottom: 0;
+        }
+
+        .info-card em {
+            display: block;
+            margin-top: 10px;
+            color: #7f8c8d;
+            font-size: 0.95em;
+        }
+
+        .insurance-option {
+            background: linear-gradient(135deg, #e3f2fd 0%, #f3e5f5 100%);
+            border-left: 6px solid #5e35b1;
+        }
+
+        ol {
+            margin: 25px 0 25px 35px;
+            counter-reset: item;
+            list-style: none;
+        }
+
+        ol li {
+            margin-bottom: 18px;
+            counter-increment: item;
+            position: relative;
+            padding-left: 15px;
+        }
+
+        ol li::before {
+            content: counter(item) ".";
+            position: absolute;
+            left: -35px;
+            font-weight: 700;
+            color: #3498db;
+            font-size: 1.2em;
+        }
+
+        ul {
+            margin: 25px 0 25px 25px;
+            list-style: none;
+        }
+
+        ul li {
+            margin-bottom: 15px;
+            padding-left: 30px;
+            position: relative;
+        }
+
+        ul li::before {
+            content: '▸';
+            position: absolute;
+            left: 0;
+            color: #3498db;
+            font-size: 1.3em;
+            font-weight: 700;
+        }
+
+        strong {
+            color: #1e3c72;
+            font-weight: 600;
+        }
+
+        .cost-highlight {
+            background: linear-gradient(135deg, #d4edda 0%, #c3e6cb 100%);
+            padding: 30px;
+            border-radius: 8px;
+            margin: 25px 0;
+            border-left: 6px solid #28a745;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+
+        .cost-highlight h3 {
+            color: #155724;
+            font-size: 1.4em;
+            margin-bottom: 20px;
+        }
+
+        .cost-item {
+            background: white;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 6px;
+            border-left: 4px solid #28a745;
+        }
+
+        .cost-item strong {
+            color: #155724;
+            font-size: 1.1em;
+        }
+
+        .prevention-box {
+            background: linear-gradient(135deg, #fff3cd 0%, #ffeaa7 100%);
+            padding: 30px;
+            border-radius: 8px;
+            margin: 25px 0;
+            border-left: 6px solid #ffc107;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+
+        .prevention-box h3 {
+            color: #856404;
+            font-size: 1.3em;
+            margin-bottom: 20px;
+        }
+
+        .conclusion-section {
+            background: linear-gradient(135deg, #e8eaf6 0%, #c5cae9 100%);
+            padding: 40px;
+            margin: 40px 0 0 0;
+            border-radius: 8px;
+            border-left: 6px solid #5e35b1;
+            text-align: center;
+        }
+
+        .conclusion-section h2 {
+            border: none;
+            text-align: center;
+            color: #5e35b1;
+            margin: 0 0 25px 0;
+            padding: 0;
+        }
+
+        .conclusion-section p {
+            text-align: center;
+            font-size: 1.1em;
+            color: #4a148c;
+            margin-bottom: 15px;
+        }
+
+        .conclusion-section p:last-child {
+            font-weight: 600;
+            margin-top: 25px;
+        }
+
+        footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            font-size: 0.95em;
+        }
+
+        .stats-highlight {
+            background: #fff8e1;
+            padding: 15px 20px;
+            border-left: 4px solid #ff9800;
+            margin: 20px 0;
+            font-weight: 500;
+        }
+
+        @media (max-width: 768px) {
+            header {
+                padding: 40px 25px;
+            }
+
+            h1 {
+                font-size: 2em;
+            }
+
+            .content,
+            .intro-section {
+                padding: 30px 25px;
+            }
+
+            h2 {
+                font-size: 1.6em;
+                margin: 35px 0 20px 0;
+            }
+
+            .info-card,
+            .cost-highlight,
+            .prevention-box,
+            .conclusion-section {
+                padding: 25px;
+            }
+
+            ol li::before {
+                left: -30px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Fahrraddiebstahl: So schützt du dein Bike und deinen Geldbeutel</h1>
+            <div class="header-subtitle">Der umfassende Ratgeber für Fahrradbesitzer</div>
+        </header>
+
+        <div class="intro-section">
+            <p>In deutschen Städten gehört Fahrraddiebstahl leider zum Alltag. Besonders hochwertige E-Bikes, Rennräder und Mountainbikes stehen im Visier von Dieben. Allein im Jahr 2023 gab es rund 150.000 gemeldete Versicherungsfälle – die Dunkelziffer liegt weit höher. Doch wie schützt man sich vor dem finanziellen Verlust?</p>
+            <p>In diesem Blog-Beitrag erfährst du, welche Versicherung wirklich sinnvoll ist und worauf du beim Kleingedruckten achten musst.</p>
+        </div>
+
+        <div class="content">
+            <h2><span class="section-number">1.</span> Die zwei Wege zum Versicherungsschutz</h2>
+            <p>Es gibt grundsätzlich zwei Möglichkeiten, dein Fahrrad abzusichern:</p>
+            
+            <div class="info-card">
+                <h3>Hausratversicherung mit Fahrradklausel</h3>
+                <p>Standardmäßig sind Räder oft nur bei Einbruchdiebstahl aus der Wohnung oder dem Keller versichert. Mit einer Zusatzklausel gilt der Schutz auch unterwegs (z. B. vor dem Supermarkt).</p>
+                <em>Ideal für: Günstigere Alltagsräder bis ca. 1.000 Euro.</em>
+            </div>
+
+            <div class="info-card insurance-option">
+                <h3>Spezielle Fahrradversicherung (Vollkasko)</h3>
+                <p>Dies ist eine eigenständige Police mit deutlich mehr Leistungen. Sie zahlt nicht nur bei Diebstahl, sondern oft auch bei Vandalismus, Sturzschäden oder Verschleiß (z. B. am E-Bike-Akku).</p>
+                <em>Ideal für: Teure Bikes, E-Bikes und Vielfahrer.</em>
+            </div>
+
+            <h2><span class="section-number">2.</span> Wann zahlt die Versicherung (und wann nicht)?</h2>
+            <p>Damit du im Ernstfall Geld siehst, müssen bestimmte Bedingungen erfüllt sein:</p>
+            <ol>
+                <li><strong>Das richtige Schloss:</strong> Die Versicherung schreibt oft vor, welche Sicherheitsstufe oder welchen Mindestpreis ein Schloss haben muss.</li>
+                <li><strong>Anschließen statt Abschließen:</strong> Das Bike muss meist an einem festen Gegenstand (Laterne, Zaun) angeschlossen sein.</li>
+                <li><strong>Polizeimeldung:</strong> Ein Diebstahl muss unverzüglich angezeigt werden. Ohne Aktenzeichen gibt es keine Erstattung.</li>
+                <li><strong>Nachweise:</strong> Halte die Kaufrechnung und die Rahmennummer immer griffbereit.</li>
+            </ol>
+
+            <h2><span class="section-number">3.</span> Besonderheit: E-Bikes und Pedelecs</h2>
+            <p>E-Bikes sind technisch komplex. Eine gute Versicherung sollte hier zusätzlich den Akku und Motor absichern – auch gegen Kurzschluss oder Feuchtigkeit. Achte darauf, dass der Neuwert erstattet wird, damit du dir im Ernstfall genau das gleiche Modell wieder kaufen kannst.</p>
+
+            <h2><span class="section-number">4.</span> Kosten-Check: Was musst du investieren?</h2>
+            <p>Sicherheit muss nicht teuer sein:</p>
+            
+            <div class="cost-highlight">
+                <h3>Investition in deine Sicherheit</h3>
+                <div class="cost-item">
+                    <p><strong>Hausratversicherung mit Fahrradschutz</strong></p>
+                    <p>Ein einfacher Schutz über die Hausratversicherung startet oft schon bei ca. <strong>4,50 € im Monat</strong>.</p>
+                </div>
+                <div class="cost-item">
+                    <p><strong>Vollkasko-Schutz für E-Bikes</strong></p>
+                    <p>Ein umfassender Vollkasko-Schutz für ein teures E-Bike kostet meist ab ca. <strong>7,50 € im Monat</strong>.</p>
+                </div>
+                <p style="margin-top: 20px; font-style: italic;">Angesichts von Anschaffungspreisen von mehreren tausend Euro ist das eine lohnende Investition.</p>
+            </div>
+
+            <h2><span class="section-number">5.</span> Prävention: Versicherung allein reicht nicht</h2>
+            <p>Trotz Versicherung ist der Ärger über ein gestohlenes Rad groß. Mit diesen Tipps machst du es Dieben schwer:</p>
+            
+            <div class="prevention-box">
+                <h3>Praktische Schutzmaßnahmen</h3>
+                <ul>
+                    <li><strong>GPS-Tracker:</strong> Versteckte Sender helfen, den Standort des Rades in Echtzeit zu verfolgen.</li>
+                    <li><strong>Codierung:</strong> Eine polizeiliche Codierung macht den Weiterverkauf für Diebe unattraktiv.</li>
+                    <li><strong>Smarte Abstellorte:</strong> Parke dein Rad nach Möglichkeit an belebten, gut beleuchteten Orten oder in gesicherten Fahrradboxen.</li>
+                </ul>
+            </div>
+
+            <div class="conclusion-section">
+                <h2>Fazit</h2>
+                <p>Ein Fahrraddiebstahl ist ärgerlich, muss aber kein finanzielles Desaster sein. Prüfe genau, ob deine aktuelle Hausratversicherung ausreicht oder ob dein neues E-Bike eine spezialisierte Vollkasko verdient.</p>
+                <p>Hast du dein Fahrrad bereits codieren lassen oder nutzt du einen GPS-Tracker? Schreib uns deine Erfahrungen in die Kommentare!</p>
+            </div>
+        </div>
+
+        <footer>
+            <p>&copy; 2024 Fahrrad-Ratgeber | Alle Rechte vorbehalten</p>
+        </footer>
+    </div>
+</body>
+</html>
